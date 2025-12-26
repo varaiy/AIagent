@@ -1,0 +1,5 @@
+Table: sales
+Columns:
+- order_id (INTEGER)
+- order_date (DATE)
+- revenue (FLOAT)
